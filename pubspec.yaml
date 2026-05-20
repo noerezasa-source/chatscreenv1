@@ -1,0 +1,33 @@
+name: chatscreeh
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.1.0
+  dash_chat_2: ^0.0.20
+  flutter_tts: ^4.2.5
+  speech_to_text: ^7.3.0
+  lottie: ^3.1.0
+  flutter_markdown: ^0.7.7+1
+  google_fonts: ^8.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/doctor.png
+    - assets/chef_robot.png
+    - assets/meal_planner.json
